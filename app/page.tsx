@@ -136,7 +136,7 @@ export default function Home() {
           <h2 className="mt-3 text-3xl">Start tracking today</h2>
           <p className="mx-auto mt-3 max-w-md text-soft">
             FoggyBrain is free to download for iPhone. No account. Your data
-            stays on your device.
+            stays on your device and in your own iCloud.
           </p>
           <div className="mt-6 flex justify-center">
             <AppStoreButton />

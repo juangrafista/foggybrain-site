@@ -38,7 +38,8 @@ export default function WelcomePage() {
       <AppStoreButton className="mt-8" />
 
       <p className="mx-auto mt-8 max-w-md text-[0.9rem] text-soft">
-        Free to use. No account. Your data stays on your device — see the{" "}
+        Free to use. No account. Your data stays on your device and in
+        your own iCloud — see the{" "}
         <Link href="/privacy">privacy policy</Link>.
       </p>
 
